@@ -1267,6 +1267,9 @@ document.getElementById('btn-submit').addEventListener('click', () => {
   // ── Show thank you immediately
   document.getElementById('checkout-card').style.display = 'none';
   document.getElementById('thankyou').style.display = 'block';
+  setTimeout(() => {
+    document.getElementById('thankyou').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }, 50);
   document.getElementById('ty-orderid').textContent  = orderId;
   document.getElementById('ty-product').textContent  = 'QUARXERY Body Wash';
   document.getElementById('ty-qty').textContent      = selectedOffer.qty + ' × ' + selectedOffer.label;
